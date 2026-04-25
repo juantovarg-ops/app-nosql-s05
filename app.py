@@ -3,7 +3,7 @@ from pymongo import MongoClient
 import pandas as pd
 
 # ─── Configuración de página ───
-st.set_page_config(page_title="Restaurantes NYC", page_icon="🍽️", layout="wide")
+st.set_page_config(page_title="Restaurantes NYC - Clase CC", page_icon="🍽️", layout="wide")
 
 st.title("🍽️ Restaurantes NYC — Sample Restaurants")
 st.caption("Consulta restaurantes y su neighborhood asociado vía MongoDB Atlas")
